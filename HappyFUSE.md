@@ -25,8 +25,20 @@ Diagrama de atividades
 
 ![](https://github.com/renanalano/oficina-de-eletrodomesticos/blob/master/diagrama-de-atividades.png)
 
+Diagrama de Sequencia
+
+![](https://github.com/renanalano/oficina-de-eletrodomesticos/blob/master/diagrama-de-sequencia.png)
+
 3. Análise de Domínio
 
 Diagrama de Classes
 
 ![](https://github.com/renanalano/oficina-de-eletrodomesticos/blob/master/Diagrama-de-Classe.png)
+
+Diagrama de Componentes
+
+![](https://github.com/renanalano/oficina-de-eletrodomesticos/blob/master/diagrama-componentes.png)
+
+Diagrama de Implantação
+
+![](https://github.com/renanalano/oficina-de-eletrodomesticos/blob/master/diagrama-implanta%C3%A7%C3%A3o.png)
