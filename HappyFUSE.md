@@ -10,7 +10,13 @@ O Software HappyFUSE é focado neste tipo de negócio, provendo controle e organ
 
 O Cliente em questão precisa de um maior controle no gerenciamento do negócio, mais agilidade nos processos de atendimento e principalmente definir os processos de análise e manutenção de equipamentos, de forma a diminuir os problemas e erros gerados por este processo atualmente, também demanda de um histórico melhor documentado dos processos de atendimento e viabilizar a computação dos dados gerados por atendimentos externos.
 
-2. Análise da Aplicação
+2. Análise da Aplicação'
 
+Diagrama de Caso de Uso - Visão Geral
+![](https://github.com/renanalano/oficina-de-eletrodomesticos/blob/master/Diagrama-de-Caso-de-Uso.png)
 
-
+Especificação de Casos de Uso
+![](https://github.com/renanalano/oficina-de-eletrodomesticos/blob/master/casos%20de%20uso/e1.png)
+![](https://github.com/renanalano/oficina-de-eletrodomesticos/blob/master/casos%20de%20uso/e2.png)
+![](https://github.com/renanalano/oficina-de-eletrodomesticos/blob/master/casos%20de%20uso/e3.png)
+![](https://github.com/renanalano/oficina-de-eletrodomesticos/blob/master/casos%20de%20uso/e4.png)
