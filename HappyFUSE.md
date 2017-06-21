@@ -42,3 +42,7 @@ Diagrama de Componentes
 Diagrama de Implantação
 
 ![](https://github.com/renanalano/oficina-de-eletrodomesticos/blob/master/diagrama-implanta%C3%A7%C3%A3o.png)
+
+Diagrama de Estrutura Composta
+
+![](https://github.com/renanalano/oficina-de-eletrodomesticos/blob/master/Composite%20Structure.png)
