@@ -33,7 +33,7 @@ Diagrama de Sequencia
 
 Diagrama de Classes
 
-![](https://github.com/renanalano/oficina-de-eletrodomesticos/blob/master/Diagrama-de-Classev2.png)
+![](https://github.com/renanalano/oficina-de-eletrodomesticos/blob/master/Diagrama-de-Classev3.png)
 
 Diagrama de Componentes
 
